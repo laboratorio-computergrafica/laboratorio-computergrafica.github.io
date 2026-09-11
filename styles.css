@@ -565,6 +565,17 @@ a.project-modal-author:focus-visible {
   }
 }
 
+.site-footer {
+  width: min(1120px, calc(100% - 32px));
+  margin: 48px auto 24px;
+  padding-top: 24px;
+  border-top: 1px solid rgb(85, 85, 85);
+  font-family: "Aileron", sans-serif;
+  font-size: 14px;
+  color: #555555;
+  text-align: center;
+}
+
 @media (max-width: 600px) {
   .page {
     width: min(100% - 24px, 1120px);
